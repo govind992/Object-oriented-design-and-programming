@@ -1,0 +1,23 @@
+## FinalIdDemo.java
+FinalIdDemo.java:5: error: competitorID has private access in Competitor
+        c.competitorID = 99;
+         ^
+1 error
+## FinalInsideDemo.java
+FinalInsideDemo.java:10: error: cannot assign a value to final variable competitorID
+        this.competitorID = 99;
+            ^
+1 error
+## FinalMethodDemo.java
+FinalMethodDemo.java:4: error: displayRules() in FinalMethodDemo cannot override displayRules() in CompetitionRules
+    public void displayRules() {
+                ^
+  overridden method is final
+1 error
+## UpcastErrorDemo.java
+UpcastErrorDemo.java:5: error: cannot find symbol
+        System.out.println(c.getBowType());
+                            ^
+  symbol:   method getBowType()
+  location: variable c of type Competitor
+1 error
